@@ -1,0 +1,21 @@
+timestamp,event_type,username,source_ip,status,details
+2026-10-20 08:01:12,successful_login,student01,192.0.2.10,success,Normal login from campus network
+2026-10-20 08:04:03,failed_login,unknown,203.0.113.42,failed,Invalid password
+2026-10-20 08:04:17,failed_login,admin,203.0.113.42,failed,Invalid password
+2026-10-20 08:04:29,failed_login,root,203.0.113.42,failed,Invalid password
+2026-10-20 08:04:42,failed_login,admin,203.0.113.42,failed,Invalid password
+2026-10-20 08:04:58,failed_login,student01,203.0.113.42,failed,Invalid password
+2026-10-20 08:05:11,failed_login,root,203.0.113.42,failed,Invalid password
+2026-10-20 08:05:24,failed_login,admin,203.0.113.42,failed,Invalid password
+2026-10-20 08:07:02,successful_login,student01,192.0.2.10,success,Normal login after password reset
+2026-10-20 08:11:19,file_permission,app.log,local,warning,World-writable permission detected on app.log
+2026-10-20 08:15:41,file_integrity,config.ini,local,warning,SHA-256 hash differs from stored baseline
+2026-10-20 08:18:02,file_integrity,readme.txt,local,pass,SHA-256 hash matches stored baseline
+2026-10-20 08:20:14,system_audit,host01,local,pass,Disk and memory information collected
+2026-10-20 08:23:09,file_permission,notes.txt,local,pass,Permissions are within expected policy
+2026-10-20 08:27:44,failed_login,guest,198.51.100.23,failed,Invalid password
+2026-10-20 08:29:30,successful_login,student02,192.0.2.22,success,Normal login from campus network
+2026-10-20 08:35:17,file_integrity,report.csv,local,pass,SHA-256 hash matches stored baseline
+2026-10-20 08:42:56,system_audit,host01,local,pass,Process summary collected
+2026-10-20 08:48:10,failed_login,student02,198.51.100.23,failed,Invalid password
+2026-10-20 08:52:33,file_permission,backup.sh,local,warning,Unexpected write permission detected
